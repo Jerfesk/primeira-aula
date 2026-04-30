@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="btn">Incrementar</button>
+
+    <div id="container"></div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        let contador = 0;
+
+        $("#btn").click(incrementar);  //# é um id... no click,, executa ao ser clicado, caso função
+
+        function incrementar(){
+            contador++;
+
+            let p = $("<p></p>");      // cria um paragrafo dentro da variavel p
+            p.text("Adicionando texto dinamico: "+ contador);  //coloca um texto e o contador
+            $("#container").append(p);   //apend é adicionar a variavel p na div criada chamada container
+        }
+
+
+    </script>
+</body>
+</html>
